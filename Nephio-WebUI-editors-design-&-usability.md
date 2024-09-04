@@ -1,1 +1,1 @@
-[Resource editing: basic flow](wiki/Resource editing: basic flow)
+[Resource editing: basic flow](https://github.com/kamilmadejek/kpt-backstage-plugins/wiki/Resource-editing:-basic-flow)
