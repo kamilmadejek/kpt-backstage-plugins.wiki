@@ -11,19 +11,19 @@
 ----
 
 3. The repository page lists all **packages** which belong to the repository. Packages are versioned sets of resource files; the versions of packages are called **revisions**. The envelope icon in "Status" column marks packages with their latest revision in **Draft** status. Draft revisions can be edited, proposed for publishing, approved, and then published as versioned revisions.  
-Proceed to some package with revision in a **Draft** mode, e.g. `cert-manager`.
+Proceed to some package with revision in a draft mode, e.g. `cert-manager`.
 
 ![image](https://github.com/user-attachments/assets/72e35757-16b0-4538-92a7-f7621d25d459)
 
 ----
 
-4. Depending on whether the package has existing published revision, you will proceed to either a page for published revision or draft revision. If you can see **View Draft Revision** button in page's header, click on it. If not, you can proceed to point 5.
+4. Depending on whether the package has existing published revision, you will proceed to either a page for published revision or draft revision. If you can see **View Draft Revision** button in page's header, click on it in order to proceed to a draft revision.
 
 ![image](https://github.com/user-attachments/assets/8504a890-d546-48df-ade1-2866a6bfcc77)
 
 ----
 
-5. This page presents contents of latest **Draft** revision of a chosen package. At the moment, the page is in a default "view" mode, which means we can view the resources, but not edit them. You can click on the resources shown on this page to open a **viewer dialog** which allows to see the resource contents - both in "table" or text (YAML) form.  
+5. This page presents contents of latest draft revision of a chosen package. At the moment, the page is in a default "view" mode, which means we can view the resources, but not edit them. You can click on the resources shown on this page to open a **viewer dialog** which allows to see the resource contents - both in "table" or text (YAML) form.  
 In order to enable resource editing, click on an **Edit** button.
 
 ![image](https://github.com/user-attachments/assets/64e4aa8d-b583-4eca-9c99-0c273e23d34f)
