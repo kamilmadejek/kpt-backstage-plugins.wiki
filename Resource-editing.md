@@ -29,4 +29,9 @@ Scroll down the list and find a resource of type **Deployment**. Click on it.
 
 ![image](https://github.com/user-attachments/assets/1bd25bc1-2ed4-4545-9083-667490c97253)
 
-## Problems and concerns
+
+----
+
+6. The editor allows modification of a resource through a collection of nested sections of controls. **Show YAML View / Show Formatted View** button switches modes of editor between GUI and text editor; changes introduced in one editor are reflected in the other. Changes made to a resource can be saved or dismissed using **Save** and **Cancel** buttons.
+
+![image](https://github.com/user-attachments/assets/5cb42d8e-2a30-4e12-b02e-09c369a0cefb)
