@@ -35,3 +35,5 @@ Scroll down the list and find a resource of type **Deployment**. Click on it.
 6. The editor allows modification of a resource through a collection of nested sections of controls. **Show YAML View / Show Formatted View** button switches modes of editor between GUI and text editor; changes introduced in one editor are reflected in the other. Changes made to a resource can be saved or dismissed using **Save** and **Cancel** buttons.
 
 ![image](https://github.com/user-attachments/assets/5cb42d8e-2a30-4e12-b02e-09c369a0cefb)
+
+The **Deployment** editor is the most complex of the already implemented editors. At this moment there are ~20 editors at different levels of complexity.
