@@ -28,7 +28,6 @@ In order to enable resource editing, click on an **Edit** button.
 
 5. 
 
-![image](https://github.com/user-attachments/assets/68af09a9-d1ad-4d5e-a5c6-0c2462ca558e)
-
+![image](https://github.com/user-attachments/assets/1bd25bc1-2ed4-4545-9083-667490c97253)
 
 ## Problems and concerns
