@@ -19,7 +19,7 @@ Proceed to some package with revision in a **Draft** mode, e.g. `cert-manager`.
 
 ----
 
-4. This page presents contents of latest **Draft** revision of a chosen package. At the moment, the page is in a default "view" mode, which means we can view the resources, but not edit them. You can click on some the resources shown on this page to open a **viewer dialog** which allows to see the resource contents - both in "table" or text (YAML) form...
+4. This page presents contents of latest **Draft** revision of a chosen package. At the moment, the page is in a default "view" mode, which means we can view the resources, but not edit them. You can click on some the resources shown on this page to open a **viewer dialog** which allows to see the resource contents - both in "table" or text (YAML) form.  
 In order to enable resource editing, click on an **Edit** button.
 
 ![image](https://github.com/user-attachments/assets/64e4aa8d-b583-4eca-9c99-0c273e23d34f)
