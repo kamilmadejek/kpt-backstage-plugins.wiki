@@ -1,4 +1,4 @@
-#### Editor dialog is small and not practical
+### Editor dialog is small and not practical
 
 Editor is placed in a dialog which does not use available space effectively.
 
