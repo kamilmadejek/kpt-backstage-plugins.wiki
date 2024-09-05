@@ -59,3 +59,12 @@ Example: (1) Namespace resource viewer, (2) Namespace editor in the YAML mode fo
 
 **Solution proposal**
 - Preserve resources' comment nodes in GUI editors.
+
+----
+
+### No support for editing code-like multi-line values
+
+Some of the resources include properties which contain code or code-like multi-line snippets. Currently GUI editors have no support for editing of this kind of content.
+
+**Solution proposal**
+- Add widget for code editing based on already used code editor.
