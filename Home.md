@@ -4,4 +4,4 @@
 
 ----
 
-[Testing environment: tips & tricks]https://github.com/kamilmadejek/kpt-backstage-plugins/wiki/Testing-environment:-tips-&-tricks
+[Testing environment: tips & tricks](https://github.com/kamilmadejek/kpt-backstage-plugins/wiki/Testing-environment:-tips-&-tricks)
